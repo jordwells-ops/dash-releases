@@ -1,12 +1,12 @@
 {
-  "version": "0.1.0-beta.15",
+  "version": "0.1.0-beta.17",
   "hardware": "esp32-s3-lcd-2.8c-nontouch",
-  "sha256": "9fba6204b3ca95369955e0cc9ab76f0b9812690db71ffc2fab81f2bf08a1ca06",
-  "notes": "Updated Wi-Fi status screens and consistent QR sizing, including a public troubleshooting link. Battery and Firmware now shows charge inside a battery icon and version status in a separate card. Removed the brief legacy connectivity screen before the original DASH boot animation.",
-  "size": 2637184,
-  "url": "https://raw.githubusercontent.com/jordwells-ops/dash-releases/c64e5a20825178d47729c197011d9b1d01396291/dash-nontouch-0.1.0-beta.15.bin",
+  "sha256": "a3c8d4b861af507fe0a30a32911c90e08cfdb640b0e38f0b7cdc83a5dbe94e73",
+  "notes": "Approved non-touch DASH beta: F4, FF1600 and F3 screens; refined dashboard spacing; full-circle FF1600/F3 backgrounds; compact alert pills and thumbnail screen selection. Digital Round removed; Relative stays Studio-only. Existing DASH Device Suite 0.4.8 is compatible; no Windows update required. Exact release image verified by OTA on the tested DASH with settings retained and healthy rendering.",
+  "size": 2894448,
+  "url": "https://raw.githubusercontent.com/jordwells-ops/dash-releases/b52e0d00580765e93a0119fc59dfc7e3f0862ae9/dash-nontouch-0.1.0-beta.17.bin",
   "approved": true,
-  "release_tag": "firmware-nontouch-v0.1.0-beta.15",
-  "release_url": "https://github.com/jordwells-ops/dash-releases/releases/tag/firmware-nontouch-v0.1.0-beta.15",
-  "approved_at": "2026-11-10T02:07:07Z"
+  "release_tag": "firmware-nontouch-v0.1.0-beta.17",
+  "release_url": "https://github.com/jordwells-ops/dash-releases/releases/tag/firmware-nontouch-v0.1.0-beta.17",
+  "approved_at": "2026-12-06T18:46:45Z"
 }
